@@ -3,7 +3,7 @@ import telebot
 from telebot import types
 
 telegrambot = "8950070144:AAG69Azi3RNhuEhatHmM3Lt1hqe0ERXt1uI"
-weather_API_key = "72cf2295031a433a860144505260110"
+weather_API_key = "72cримармив4505260110"
 
 bot = telebot.TeleBot(telegrambot)
 
