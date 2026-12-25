@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Трансформациялар және анимациялар</title>
+</head>
+<body>
+    <style>
+    .animated-box{
+        width: 100px;
+        height: 100px;
+        background-color: rgb(233, 170, 23);
+        color: aliceblue;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 50px;
+        animation: moveAndrotate 2s infinite;
+    }
+    @keyframes moveAndrotate {
+        0%{
+            transform: translate(0) rotate(0deg);
+        }
+        50%{
+            transform: translateX(100px) rotate(180deg);
+        }
+        100%{
+            transform: translate(0) rotate(0deg);
+        }
+    }
+    </style>
+    <div class="animated-box">Animated-box</div>
+    <script>
+        </script>
+</body>
+</html>
